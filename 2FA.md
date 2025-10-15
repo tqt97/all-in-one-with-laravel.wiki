@@ -1,5 +1,7 @@
 ```
 composer require pragmarx/google2fa-laravel
+composer require bacon/bacon-qr-code
+
 ```
 
 ```
