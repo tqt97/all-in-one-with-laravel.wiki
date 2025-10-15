@@ -2,7 +2,7 @@
 
 ---
 
-## 🧭 Tổng quan
+### 🧭 Tổng quan
 
 Nhiều ứng dụng web yêu cầu người dùng xác minh địa chỉ email trước khi sử dụng. Thay vì buộc bạn phải tự tay triển khai lại tính năng này cho mỗi ứng dụng, Laravel cung cấp các dịch vụ tích hợp tiện lợi để gửi và xác minh yêu cầu xác minh email.
 
