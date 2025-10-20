@@ -1,0 +1,1 @@
+Sử dụng package của laravel [https://laravel.com/docs/12.x/socialite](https://laravel.com/docs/12.x/socialite)
